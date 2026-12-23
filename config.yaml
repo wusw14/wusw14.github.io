@@ -1,6 +1,6 @@
-index: contents/example/index
-projects: contents/example/projects
-blogs: contents/example/blogs
+index: contents/shiwen/index
+projects: contents/shiwen/projects
+# blogs: contents/shiwen/blogs
 
 i18n:
   default: en

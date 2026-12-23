@@ -1,0 +1,10 @@
+# 期号和页码采用 Google Scholar 与 DBLP 一致的记录。
+title: "FilterPilot: An Interactive Assistant for Adapting Filtering Predicate to Table Content"
+year: 2026
+venue: PVLDB 19(12), 4626–4629 · Demo
+shortVenue: PVLDB
+authors: Shiwen Wu, Yuqi Wang, Yue Pang, Xiaofang Zhou
+link: https://doi.org/10.14778/3827998.3828082
+tags: [ AI4DB ]
+thumbnail: ./images/filterpilot.png
+figure: FilterPilot user interface

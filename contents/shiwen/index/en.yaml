@@ -1,0 +1,21 @@
+name: Shiwen Wu
+bio: My research focuses on AI for databases (AI4DB), particularly data preparation, entity resolution, and query reformulation. I also study graph learning for recommender systems.
+interests:
+  - AI4DB
+  - Graph learning
+  - Recommender systems
+experience:
+  hkust:
+    organization: HKUST
+    role: PhD thesis defense completed, Computer Science and Engineering
+    advisor: Xiaofang Zhou
+  alibaba:
+    organization: Alibaba DAMO Academy
+    role: Algorithm Engineer
+  pku:
+    organization: Peking University
+    role: Master’s in Data Science, Academy for Advanced Interdisciplinary Studies
+    advisor: Bin Cui
+  tsinghua:
+    organization: Tsinghua University
+    role: Bachelor’s in Management Information Systems, School of Economics and Management

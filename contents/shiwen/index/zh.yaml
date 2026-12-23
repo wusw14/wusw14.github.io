@@ -1,0 +1,21 @@
+name: 吴史文
+bio: 研究方向为数据库智能化（AI4DB），主要研究数据准备、实体解析与查询改写，同时关注图学习在推荐系统中的应用。
+interests:
+  - AI4DB
+  - 图学习
+  - 推荐系统
+experience:
+  hkust:
+    organization: 香港科技大学
+    role: 通过计算机科学与工程博士论文答辩
+    advisor: 周晓方
+  alibaba:
+    organization: 阿里巴巴达摩院
+    role: 算法工程师
+  pku:
+    organization: 北京大学
+    role: 前沿交叉学科研究院，数据科学硕士
+    advisor: 崔斌
+  tsinghua:
+    organization: 清华大学
+    role: 经济管理学院，管理信息系统本科

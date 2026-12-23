@@ -7,4 +7,5 @@ dist/
 # Keep private profiles and local archives out of the template.
 /contents/*
 !/contents/example/
+!/contents/shiwen/
 *.zip

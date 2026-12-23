@@ -1,0 +1,28 @@
+scholar: https://scholar.google.com/citations?user=9tbaXDIAAAAJ&hl=zh-CN
+email: ""
+github: "wusw14"
+linkedin: ""
+x: ""
+experience:
+  - id: hkust
+    period: "2026.09"
+  - id: alibaba
+    period: 2021–2022
+  - id: pku
+    period: 2018–2021
+  - id: tsinghua
+    period: 2014–2018
+photo: ./portrait.jpg
+photoLayout: portrait
+photoZoom: 1.5
+selected:
+  projects:
+    - papers/aligning-predicates.yaml
+    - papers/filterpilot.yaml
+    - papers/entity-resolution.yaml
+    - papers/gnn-survey.yaml
+
+appearance:
+  primary: "#be3042"
+  accent: "#7753bd"
+  background: towpath

@@ -1,0 +1,9 @@
+title: "Blocker and Matcher Can Mutually Benefit: A Co-Learning Framework for Low-Resource Entity Resolution"
+year: 2023
+venue: PVLDB 17(3), 292–304
+shortVenue: PVLDB
+authors: Shiwen Wu, Qiyu Wu, Honghua Dong, Wen Hua, Xiaofang Zhou
+link: https://doi.org/10.14778/3632093.3632096
+tags: [ AI4DB ]
+thumbnail: ./images/entity-resolution.png
+figure: Co-learning between the blocker and matcher

@@ -1,0 +1,9 @@
+title: "Graph Neural Networks in Recommender Systems: A Survey"
+year: 2022
+venue: ACM Computing Surveys 55(5), 1–37
+shortVenue: ACM CSUR
+authors: Shiwen Wu, Fei Sun, Wentao Zhang, Xu Xie, Bin Cui
+link: https://scholar.google.com/citations?view_op=view_citation&user=9tbaXDIAAAAJ&citation_for_view=9tbaXDIAAAAJ:qjMakFHDy7sC
+tags: [ Recommendation ]
+thumbnail: ./images/gnn-survey.png
+figure: Graph structures in recommender systems

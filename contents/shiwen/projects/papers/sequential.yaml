@@ -1,0 +1,8 @@
+title: Contrastive Learning for Sequential Recommendation
+year: 2022
+venue: ICDE 2022, 1259–1273
+authors: Xu Xie, Fei Sun, Zhaoyang Liu, Shiwen Wu, Jinyang Gao, Jiandong Zhang, Bolin Ding, Bin Cui
+link: https://scholar.google.com/citations?view_op=view_citation&user=9tbaXDIAAAAJ&citation_for_view=9tbaXDIAAAAJ:u-x6o8ySG0sC
+tags: [ Recommendation ]
+thumbnail: ./images/sequential.png
+figure: CL4SRec framework

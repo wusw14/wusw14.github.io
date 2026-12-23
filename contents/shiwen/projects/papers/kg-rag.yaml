@@ -1,0 +1,9 @@
+title: A Pilot Empirical Study on When and How to Use Knowledge Graphs as Retrieval Augmented Generation
+year: 2026
+venue: DASFAA 2026, 471–488
+shortVenue: DASFAA
+authors: Xujie Yuan, Yongxu Liu, Shimin Di, Shiwen Wu, Libin Zheng, Rui Meng, Lei Chen, Xiaofang Zhou, Jian Yin
+link: https://doi.org/10.1007/978-981-92-0372-7_29
+tags: [ Graph ]
+thumbnail: ./images/kg-rag.png
+figure: KG-RAG workflow and configuration choices

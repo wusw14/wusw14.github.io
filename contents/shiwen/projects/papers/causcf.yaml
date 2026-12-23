@@ -1,0 +1,8 @@
+title: "CausCF: Causal Collaborative Filtering for Recommendation Effect Estimation"
+year: 2021
+venue: CIKM 2021, 4253–4263
+authors: Xu Xie, Zhaoyang Liu, Shiwen Wu, Fei Sun, Cihang Liu, Jiawei Chen, Jinyang Gao, Bin Cui, Bolin Ding
+link: https://scholar.google.com/citations?view_op=view_citation&user=9tbaXDIAAAAJ&citation_for_view=9tbaXDIAAAAJ:9yKSN-GCB0IC
+tags: [ Recommendation ]
+thumbnail: ./images/causcf.png
+figure: Causal collaborative filtering via tensor factorization

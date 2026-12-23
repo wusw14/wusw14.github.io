@@ -1,0 +1,8 @@
+title: "MeGraph: Capturing Long-Range Interactions by Alternating Local and Hierarchical Aggregation on Multi-Scaled Graph Hierarchy"
+year: 2023
+venue: NeurIPS 36, 63609–63641
+authors: Honghua Dong, Jiawei Xu, Yu Yang, Rui Zhao, Shiwen Wu, Chun Yuan, Xiu Li, Chris J. Maddison, Lei Han
+link: https://sites.google.com/view/megraph
+tags: [ Graph ]
+thumbnail: ./images/megraph.png
+figure: MeGraph architecture
