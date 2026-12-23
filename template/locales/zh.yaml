@@ -1,0 +1,91 @@
+common:
+  storage: 浏览器无法保存设置
+  close: 关闭
+  all: 全部
+  missing: 这条内容不存在。
+  top: 回到顶部
+scene:
+  play: 播放动画
+  pause: 暂停动画
+  explore: 放大浏览
+  exit: 退出浏览（Esc）
+  out: 缩小
+  reset: 复位视图
+  in: 放大
+  touch: 拖动查看 · 双指缩放
+  mouse: 鼠标拖动 · 滚轮缩放
+nav:
+  home: 主页
+  projects: 项目与论文
+  publications: 论文
+  blog: 博客
+  menu: 打开导航
+  theme: 主题
+  language: 语言
+home:
+  email: 电子邮箱
+  contact: 联系我
+  cv: 查看简历
+  viewAll: 查看全部
+  advisor: "导师 · "
+  advisorSuffix: 教授
+  selected: 代表工作
+  featured: 精选项目
+  experience: 教育与工作经历
+  posts: 精选文章
+  research: 研究方向
+  print: 打印或另存为 PDF
+work:
+  enlarge: 点击放大
+  illustration: 示意图
+  noPapers: 暂无相关论文。
+  record: 论文信息
+  open: 打开项目
+  title: 项目与论文
+  projects: 项目
+  empty: 暂无项目。
+  allPapers: 全部论文
+blog:
+  write: 写文章
+  search: 搜索文章
+  placeholder: 搜索文章…
+  empty: 没有匹配的文章。
+  clear: 清除筛选
+  all: 全部文章
+  download: 下载 Markdown
+  edit: 编辑
+  delete: 删除
+  next: 下一篇
+  confirm: 删除这篇本地文章？
+editor:
+  edit: 编辑文章
+  new: 新文章
+  title: 标题
+  category: 分类
+  cover: 封面
+  body: 正文（Markdown）
+  notice: 文章仅保存在当前浏览器中。
+  cancel: 取消
+  save: 保存到本地
+  required: 请填写标题和正文。
+  error: 存储空间不足或不可用。
+contact:
+  message: 欢迎交流研究、讨论合作，或者写封邮件打个招呼。
+  copy: 复制邮箱
+  copied: 已复制邮箱
+topics:
+  research: 研究
+  notes: 笔记
+  life: 生活
+theme:
+  light: 日间
+  dark: 夜间
+  auto: 跟随系统
+cover:
+  canal: 八字桥
+  towpath: 古纤道
+  hills: 晨雾
+  sea: 海岸
+  lilac: 淡紫
+  arch: 建筑
+  fiber: 纤维

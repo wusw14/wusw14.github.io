@@ -1,0 +1,114 @@
+@font-face {
+  font-family: MaShan;
+  src: url('/title.ttf') format('truetype');
+  font-display: swap;
+}
+:root {
+  color: #fffdf5;
+  background: #102428;
+  --side: clamp(26px, 4vw, 80px);
+  --bottom: max(5.5vh, 30px, env(safe-area-inset-bottom));
+  --size: 44px;
+}
+* { box-sizing: border-box }
+body { margin: 0; overflow: hidden; user-select: none; font-family: "Songti SC", SimSun, serif }
+#landscape, #poster, canvas, #overlay {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+}
+#poster { object-fit: cover; object-position: 57% 54% }
+#landscape { touch-action: manipulation }
+#overlay {
+  pointer-events: none;
+  transition: opacity .5s;
+  background: radial-gradient(ellipse 36% 62% at 0 10%, #00141461, transparent),
+    linear-gradient(transparent 77%, #0317194a);
+}
+#overlay[inert] { opacity: 0 }
+header {
+  position: absolute; top: max(8vh, env(safe-area-inset-top)); left: var(--side);
+  display: flex; flex-direction: row-reverse; gap: clamp(9px, 1vw, 22px);
+  text-shadow: 0 2px 12px #061514a8;
+}
+h1 {
+  font: 400 clamp(46px, min(4.7vw, 8vh), 92px)/1 MaShan, KaiTi, serif;
+  letter-spacing: .13em; margin: 0; writing-mode: vertical-rl;
+}
+.inscription {
+  display: flex; align-items: center; flex-direction: column; padding-top: .6em;
+  font-size: clamp(14px, min(1.14vw, 2vh), 20px); letter-spacing: .28em;
+}
+.inscription::before { content: ""; height: 2.15em; width: 1px; background: #fffce5c2; margin-bottom: .9em }
+.inscription > span { writing-mode: vertical-rl; line-height: 1.35 }
+.dot { text-orientation: upright; letter-spacing: 0 }
+.inscription img { margin-top: .82em; width: 1.26em; height: auto; transform: rotate(-2deg) }
+footer {
+  position: absolute; left: var(--side); right: var(--side); bottom: var(--bottom);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.controls { display: flex; gap: clamp(9px, 1vw, 18px) }
+button {
+  border: 1px solid #fffef261; color: inherit; border-radius: 60px;
+  height: var(--size); width: var(--size); padding: 0;
+  position: relative; display: grid; place-items: center;
+  background: #10252645; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  cursor: pointer; pointer-events: auto; transition: background .25s, border .25s;
+}
+button[hidden], [data-paused] .pause, button:not([data-paused]) .play, :fullscreen .expand,
+:root:not(:fullscreen) .contract, #rain[aria-pressed=false] .drops { display: none }
+button:focus-visible { outline: 2px solid #fff; outline-offset: 4px }
+button svg { width: 49%; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round }
+button::before, #notice {
+  font: 13px/1.4 system-ui, sans-serif; letter-spacing: .08em; white-space: nowrap;
+  padding: 6px 11px; border-radius: 7px; background: #041f24bd; color: white;
+  opacity: 0; transition: opacity .2s; pointer-events: none;
+}
+button::before { content: attr(aria-label); position: absolute; bottom: calc(100% + 10px) }
+#notice { position: fixed; left: 50%; bottom: calc(var(--bottom) + 60px); transform: translateX(-50%) }
+#notice.visible { opacity: 1 }
+@media (hover: hover) {
+  button:hover { background: #ffffff33; border-color: #fffdf5ae }
+  button:hover::before { opacity: 1; transition-delay: .38s }
+}
+#sound {
+  width: auto; display: flex; gap: 12px; padding: 0 18px;
+  font: 16px/1 "Songti SC", SimSun, serif; letter-spacing: .14em;
+}
+.waveform { display: flex; height: 21px; align-items: center; gap: 2px }
+.waveform i { height: 26%; width: 1.6px; border-radius: 3px; background: currentColor; animation: play 1s ease-in-out infinite alternate paused }
+.waveform i:nth-child(2), .waveform i:nth-child(6) { height: 56%; animation-delay: -.36s }
+.waveform i:nth-child(3) { height: 92%; animation-delay: -.67s }
+.waveform i:nth-child(4) { height: 45%; animation-delay: -.25s }
+.waveform i:nth-child(5) { height: 75%; animation-delay: -.58s }
+#sound[aria-pressed=true] { color: #ffe1ac; border-color: #ffdfabab }
+#sound[aria-pressed=true] i { animation-play-state: running }
+@keyframes play { from { transform: scaleY(.46) } to { transform: scaleY(1.25) } }
+@media (max-width: 650px), (max-height: 520px) {
+  :root { --size: 39px; --side: 5vw; --bottom: max(24px, env(safe-area-inset-bottom)) }
+  header { top: max(6vh, 25px, env(safe-area-inset-top)); gap: 5px }
+  h1 { font-size: clamp(32px, min(11vw, 8vh), 49px) }
+  .inscription { font-size: 12px }
+  .inscription::before { height: 1em }
+  #sound { padding: 0 12px; font-size: 14px; gap: 8px }
+  .controls { gap: 7px }
+  #overlay { background: radial-gradient(ellipse 62% 50% at 0 6%, #0017219c, transparent), linear-gradient(transparent 80%, #00161f52) }
+}
+@media (max-width: 340px) {
+  :root { --size: 36px }
+  .controls { gap: 5px }
+}
+@media (prefers-reduced-motion: reduce) {
+  #overlay, button { transition: none }
+  .waveform i { animation: none }
+}
+.explore{touch-action:none;cursor:grab}
+.explore.grabbing{cursor:grabbing}
+.zoom{position:absolute;bottom:var(--bottom);left:50%;transform:translateX(-50%);display:flex;align-items:center;pointer-events:auto;
+  border-radius:40px;background:#15243e68;border:1px solid #ffffff6b;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.zoom button{border:0;background:none;font:22px/1 system-ui;backdrop-filter:none;height:calc(var(--size) - 2px)}
+.zoom button:hover{background:#ffffff20}
+#center{width:60px;font-size:14px;font-variant-numeric:tabular-nums}
+#landscape[data-scene=towpath] #poster{object-position:55% 48%}
+@media(max-width:800px){
+  .zoom{bottom:calc(var(--bottom) + var(--size) + 12px)}
+  #notice{bottom:calc(var(--bottom) + 110px)}
+}

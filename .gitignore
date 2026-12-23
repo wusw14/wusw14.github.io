@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.DS_Store
+
+.backup-before-migration-*/
+
+# Keep private profiles and local archives out of the template.
+/contents/*
+!/contents/example/
+*.zip

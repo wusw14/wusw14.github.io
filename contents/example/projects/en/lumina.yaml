@@ -1,0 +1,7 @@
+title: Lumina — Neural Fiber Rendering
+summary: |-
+  Rendering the soft sheen of woven fibers in real time.
+
+  Look at a spool of silk from two angles and the same strand can go from almost black to brilliant white. Lumina is a study of that change in appearance.
+
+  Each strand follows a spline. A small network estimates the light scattered by its neighbors, while a conventional shader handles the sharp highlight on the strand itself. Separating those two effects makes it possible to tune the silhouette without retraining the network.

@@ -1,0 +1,7 @@
+title: Rain over Jiangnan
+summary: |-
+  A quiet canal scene with rain and interactive ripples.
+
+  The stone steps and the base of the bridge trace a natural boundary between the town and the water. I used this line to join a depth mesh for the buildings to a separate surface for the canal.
+
+  Tap the water and a ray from the camera locates the point where the wave begins. The wave spreads in world space, so a distant ripple appears smaller than one near the viewer.

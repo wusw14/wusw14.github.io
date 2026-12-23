@@ -1,0 +1,91 @@
+common:
+  storage: Browser storage unavailable
+  close: Close
+  all: All
+  missing: This entry is unavailable.
+  top: Back to top
+scene:
+  play: Play animation
+  pause: Pause animation
+  explore: Explore scene
+  exit: Exit viewer (Esc)
+  out: Zoom out
+  reset: Reset view
+  in: Zoom in
+  touch: Drag to pan · Pinch to zoom
+  mouse: Drag to pan · Scroll to zoom
+nav:
+  home: Home
+  projects: Projects & Pub
+  publications: Publications
+  blog: Blog
+  menu: Navigation
+  theme: Theme
+  language: Language
+home:
+  email: Email
+  contact: Get in touch
+  cv: View CV
+  viewAll: View all
+  advisor: "Advisor · "
+  advisorSuffix: ""
+  selected: Featured work
+  featured: Featured work
+  experience: Education & Experience
+  posts: Selected posts
+  research: Research
+  print: Print / Save PDF
+work:
+  enlarge: Enlarge image
+  illustration: Illustration
+  noPapers: No papers found.
+  record: Publication record
+  open: Open project
+  title: Projects & Publications
+  projects: Projects
+  empty: No projects yet.
+  allPapers: All papers
+blog:
+  write: Write
+  search: Search posts
+  placeholder: Search posts…
+  empty: No posts found.
+  clear: Clear filters
+  all: All posts
+  download: Download Markdown
+  edit: Edit
+  delete: Delete
+  next: Next post
+  confirm: Delete this local post?
+editor:
+  edit: Edit post
+  new: New post
+  title: Title
+  category: Category
+  cover: Cover
+  body: Body (Markdown)
+  notice: Posts are saved only in this browser.
+  cancel: Cancel
+  save: Save locally
+  required: Enter a title and body.
+  error: Could not save. Check available storage.
+contact:
+  message: For research, collaborations, or just a hello, send me an email.
+  copy: Copy email
+  copied: Email copied
+topics:
+  research: Research
+  notes: Notes
+  life: Life
+theme:
+  light: Day
+  dark: Night
+  auto: System
+cover:
+  canal: Bazi Bridge
+  towpath: Old Towpath
+  hills: Dawn
+  sea: Coast
+  lilac: Lilac
+  arch: Architecture
+  fiber: Lumina

@@ -1,0 +1,12 @@
+index: contents/example/index
+projects: contents/example/projects
+blogs: contents/example/blogs
+
+i18n:
+  default: en
+  languages: [en, zh]
+
+appearance:
+  theme: auto           # auto 跟随系统，也可设为 light 或 dark
+  rain: true
+  # primary、accent 和 background 默认读取当前 index/personal.yaml，也可在这里覆盖。

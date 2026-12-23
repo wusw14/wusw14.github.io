@@ -1,0 +1,18 @@
+email: anonymous@example.com
+github: ""
+linkedin: ""
+x: ""
+selected:
+  projects:
+    - lumina.yaml
+  blogs:
+    - mist.md
+    - light.md
+    - coast.md
+
+photo: ./avatar.svg
+
+appearance:
+  primary: "#7753bd"
+  accent: "#be3042"
+  background: canal
